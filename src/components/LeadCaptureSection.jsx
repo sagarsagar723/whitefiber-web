@@ -2,6 +2,7 @@ import React from 'react';
 import { Factory, Mail, MapPin, MessageCircle, Phone } from 'lucide-react';
 import { COMPANY_INFO } from '../data/siteData';
 import { RfqForm } from './RfqForm';
+import { WhatsAppIcon } from './WhatsAppIcon';
 
 export function LeadCaptureSection({ sampleSelection }) {
   const whatsappDirect = `https://wa.me/${COMPANY_INFO.hqPhoneRaw}?text=${encodeURIComponent(
@@ -47,16 +48,36 @@ export function LeadCaptureSection({ sampleSelection }) {
                 </a>
 
                 <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-1">
-                  <a
-                    href={`tel:${COMPANY_INFO.hqPhone.replace(/\s+/g, '')}`}
-                    className="flex items-center gap-3 rounded-[18px] border border-[#E5E2DA] bg-[#FAF8F4] p-4 transition hover:border-[#1B6B44]/40"
-                  >
-                    <Phone className="h-4 w-4 text-[#1B6B44]" />
-                    <div>
+                  <div className="rounded-[18px] border border-[#E5E2DA] bg-[#FAF8F4] p-4">
+                    <div className="flex items-center gap-2.5">
+                      <Phone className="h-4 w-4 shrink-0 text-[#1B6B44]" />
                       <div className="text-xs font-semibold text-[#4D5952]">Headquarters Line</div>
-                      <div className="text-sm font-bold text-[#141B17]">{COMPANY_INFO.hqPhone}</div>
                     </div>
-                  </a>
+                    <div className="mt-2.5 space-y-2 pl-6">
+                      {COMPANY_INFO.hqPhones.map((phone) => (
+                        <div key={phone.raw} className="flex items-center justify-between gap-3">
+                          <a
+                            href={`tel:+${phone.raw}`}
+                            className="text-sm font-bold text-[#141B17] hover:text-[#1B6B44] transition"
+                          >
+                            {phone.display}
+                          </a>
+                          <a
+                            href={`https://wa.me/${phone.raw}?text=${encodeURIComponent(
+                              'Hello WhiteFiber Headquarters, we would like to inquire about biodegradable export products.'
+                            )}`}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            aria-label={`Chat on WhatsApp at ${phone.display}`}
+                            title={`WhatsApp ${phone.display}`}
+                            className="inline-flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-[#25D366]/15 text-[#1B6B44] transition hover:bg-[#25D366] hover:text-white"
+                          >
+                            <WhatsAppIcon className="h-3.5 w-3.5" />
+                          </a>
+                        </div>
+                      ))}
+                    </div>
+                  </div>
 
                   <a
                     href={`tel:${COMPANY_INFO.plantPhone.replace(/\s+/g, '')}`}

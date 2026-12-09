@@ -4,6 +4,7 @@ import { Factory, Mail, MapPin, Phone } from 'lucide-react';
 import { BrandLogo } from './BrandLogo';
 import { COMPANY_INFO } from '../data/siteData';
 import { assetUrl } from '../utils/assetUrl';
+import { WhatsAppIcon } from './WhatsAppIcon';
 
 function FooterNavLink({ href, className, children }) {
   const inRouter = useInRouterContext();
@@ -68,15 +69,29 @@ export function Footer({ onOpenQuote, onOpenCookieSettings }) {
                 <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-[#84D8AA]" />
                 <span>{COMPANY_INFO.hqAddress}</span>
               </li>
-              <li>
-                <a
-                  href={`tel:${COMPANY_INFO.hqPhone.replace(/\s+/g, '')}`}
-                  className="inline-flex items-center gap-2 hover:text-white transition"
-                >
-                  <Phone className="h-4 w-4 text-[#84D8AA]" />
-                  <span>{COMPANY_INFO.hqPhone}</span>
-                </a>
-              </li>
+              {COMPANY_INFO.hqPhones.map((phone) => (
+                <li key={phone.raw} className="flex items-center gap-2">
+                  <Phone className="h-4 w-4 shrink-0 text-[#84D8AA]" />
+                  <a
+                    href={`tel:+${phone.raw}`}
+                    className="hover:text-white transition"
+                  >
+                    {phone.display}
+                  </a>
+                  <a
+                    href={`https://wa.me/${phone.raw}?text=${encodeURIComponent(
+                      'Hello WhiteFiber Headquarters, we would like to inquire about biodegradable export products.'
+                    )}`}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label={`WhatsApp ${phone.display}`}
+                    title={`WhatsApp ${phone.display}`}
+                    className="inline-flex items-center justify-center text-[#25D366] hover:text-white transition"
+                  >
+                    <WhatsAppIcon className="h-3.5 w-3.5" />
+                  </a>
+                </li>
+              ))}
               <li>
                 <a
                   href={`mailto:${COMPANY_INFO.email}`}
