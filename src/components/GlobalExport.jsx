@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { Anchor, ArrowRight, Globe2, Ship } from 'lucide-react';
 import { COMPANY_INFO, EXPORT_REGIONS } from '../data/siteData';
+import { assetUrl } from '../utils/assetUrl';
 
 export function GlobalExport({ onOpenQuote }) {
   const [selectedRegion, setSelectedRegion] = useState(EXPORT_REGIONS[0]);
@@ -76,7 +77,7 @@ export function GlobalExport({ onOpenQuote }) {
           <div className="lg:col-span-6">
             <div className="overflow-hidden rounded-[24px] border border-[#E5E2DA] bg-[#FAF8F4] shadow-sm">
               <img
-                src="/images/export-facility.jpg"
+                src={assetUrl('/images/export-facility.jpg')}
                 alt="Global container export logistics from WhiteFiber Morbi Gujarat"
                 width={760}
                 height={443}

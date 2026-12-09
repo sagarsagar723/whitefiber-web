@@ -1,6 +1,7 @@
 import React from 'react';
 import { CheckCircle2, Factory, Shield } from 'lucide-react';
 import { OEM_STEPS, WHY_PILLARS } from '../data/siteData';
+import { assetUrl } from '../utils/assetUrl';
 
 export function OemAndQuality({ onOpenQuote }) {
   return (
@@ -44,7 +45,7 @@ export function OemAndQuality({ onOpenQuote }) {
           <div className="lg:col-span-6">
             <div className="relative overflow-hidden rounded-[24px] border border-white/15 bg-[#193026]">
               <img
-                src="/images/greener-future.jpg"
+                src={assetUrl('/images/greener-future.jpg')}
                 alt="Sustainable manufacturing and eco-friendly packaging commitment at WhiteFiber"
                 width={612}
                 height={382}

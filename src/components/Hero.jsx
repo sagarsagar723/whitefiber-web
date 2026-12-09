@@ -1,6 +1,7 @@
 import React from 'react';
 import { ArrowRight, CheckCircle2, FileDown, PackageCheck, ShieldCheck } from 'lucide-react';
 import { COMPANY_INFO } from '../data/siteData';
+import { assetUrl } from '../utils/assetUrl';
 
 export function Hero({ onOpenQuote, onOpenCatalog }) {
   return (
@@ -77,7 +78,7 @@ export function Hero({ onOpenQuote, onOpenCatalog }) {
           <div className="lg:col-span-6">
             <div className="relative overflow-hidden rounded-[24px] border border-[#E5E2DA] bg-[#EAE6DC] shadow-xl">
               <img
-                src="/images/hero-packaging.jpg"
+                src={assetUrl('/images/hero-packaging.jpg')}
                 alt="WhiteFiber eco-friendly packaging collection including virgin kraft bags, sugarcane bagasse clamshells, ripple paper cups, and facial tissues"
                 width={1376}
                 height={768}

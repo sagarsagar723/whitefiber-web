@@ -9,6 +9,7 @@ import {
   Sparkles,
 } from 'lucide-react';
 import { PRODUCT_CATEGORIES } from '../data/siteData';
+import { assetUrl } from '../utils/assetUrl';
 
 function ProductShowcaseCarousel({ product }) {
   const [slideIndex, setSlideIndex] = useState(0);
@@ -69,7 +70,7 @@ function ProductShowcaseCarousel({ product }) {
           {slides.map((slide, idx) => (
             <img
               key={slide.src + idx}
-              src={slide.src}
+              src={assetUrl(slide.src)}
               alt={slide.alt || product.name}
               width={slide.width}
               height={slide.height}

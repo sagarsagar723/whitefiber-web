@@ -1,6 +1,7 @@
 import React from 'react';
 import { Award, Building2, Globe2, ShieldCheck } from 'lucide-react';
 import { CERTIFICATIONS, COMPANY_INFO, HERO_METRICS } from '../data/siteData';
+import { assetUrl } from '../utils/assetUrl';
 
 export function TrustAndHeritage() {
   return (
@@ -79,7 +80,7 @@ export function TrustAndHeritage() {
                 </div>
                 <div className="shrink-0 overflow-hidden rounded-xl bg-white p-2 w-24 sm:w-28">
                   <img
-                    src="/images/fsc-badge.jpg"
+                    src={assetUrl('/images/fsc-badge.jpg')}
                     alt="FSC C209630 certification badge — The mark of responsible forestry"
                     width={1024}
                     height={1525}

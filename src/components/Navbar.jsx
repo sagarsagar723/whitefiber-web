@@ -3,6 +3,7 @@ import { Link, useInRouterContext } from 'react-router-dom';
 import { Menu, Phone, Mail, FileText, ArrowUpRight, X } from 'lucide-react';
 import { BrandLogo } from './BrandLogo';
 import { COMPANY_INFO } from '../data/siteData';
+import { assetUrl } from '../utils/assetUrl';
 
 const NAV_LINKS = [
   { label: 'Products', href: '/#products' },
@@ -23,7 +24,7 @@ function NavItemLink({ href, className, onClick, children, ...props }) {
     );
   }
   return (
-    <a href={href} className={className} onClick={onClick} {...props}>
+    <a href={assetUrl(href)} className={className} onClick={onClick} {...props}>
       {children}
     </a>
   );

@@ -12,6 +12,7 @@ import {
 } from 'lucide-react';
 import { BLOG_POSTS, getBlogPostBySlug } from '../data/blogData';
 import { SEO } from './SEO';
+import { assetUrl } from '../utils/assetUrl';
 
 const CATEGORIES = ['All', ...new Set(BLOG_POSTS.map((post) => post.category))];
 
@@ -187,7 +188,7 @@ export function BlogSection({ onOpenQuote, onOpenCatalog }) {
                 aria-label={`Read guide: ${post.title}`}
               >
                 <img
-                  src={post.image}
+                  src={assetUrl(post.image)}
                   alt={post.imageAlt}
                   width={post.imageWidth}
                   height={post.imageHeight}
@@ -291,7 +292,7 @@ export function BlogSection({ onOpenQuote, onOpenCatalog }) {
 
               <div className="mt-6 overflow-hidden rounded-[18px] border border-[#E5E2DA] bg-[#F3F1EB]">
                 <img
-                  src={activePost.image}
+                  src={assetUrl(activePost.image)}
                   alt={activePost.imageAlt}
                   width={activePost.imageWidth}
                   height={activePost.imageHeight}

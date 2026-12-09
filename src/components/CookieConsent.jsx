@@ -1,5 +1,6 @@
 import React, { useEffect, useState } from 'react';
 import { Cookie, Settings2, ShieldCheck, X } from 'lucide-react';
+import { assetUrl } from '../utils/assetUrl';
 
 const STORAGE_KEY = 'whitefiber_cookie_consent_v1';
 
@@ -103,11 +104,11 @@ export function CookieConsent({ forceOpenSignal = 0 }) {
         We use essential storage to keep this site and your RFQ preferences working. Optional
         analytics or marketing cookies stay off unless you opt in (GDPR &amp; CCPA). We never sell
         your personal data. Read our{' '}
-        <a href="/privacy-policy/" className="font-semibold text-[#1B6B44] underline underline-offset-2">
+        <a href={assetUrl('/privacy-policy/')} className="font-semibold text-[#1B6B44] underline underline-offset-2">
           Privacy Policy
         </a>{' '}
         and{' '}
-        <a href="/terms-and-conditions/" className="font-semibold text-[#1B6B44] underline underline-offset-2">
+        <a href={assetUrl('/terms-and-conditions/')} className="font-semibold text-[#1B6B44] underline underline-offset-2">
           Terms &amp; Conditions
         </a>
         .

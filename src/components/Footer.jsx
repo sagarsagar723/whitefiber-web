@@ -3,6 +3,7 @@ import { Link, useInRouterContext } from 'react-router-dom';
 import { Factory, Mail, MapPin, Phone } from 'lucide-react';
 import { BrandLogo } from './BrandLogo';
 import { COMPANY_INFO } from '../data/siteData';
+import { assetUrl } from '../utils/assetUrl';
 
 function FooterNavLink({ href, className, children }) {
   const inRouter = useInRouterContext();
@@ -14,7 +15,7 @@ function FooterNavLink({ href, className, children }) {
     );
   }
   return (
-    <a href={href} className={className}>
+    <a href={assetUrl(href)} className={className}>
       {children}
     </a>
   );
@@ -126,7 +127,7 @@ export function Footer({ onOpenQuote, onOpenCookieSettings }) {
             <div className="mt-4 flex items-center gap-4">
               <div className="w-20 overflow-hidden rounded-xl bg-white p-1.5">
                 <img
-                  src="/images/fsc-badge.jpg"
+                  src={assetUrl('/images/fsc-badge.jpg')}
                   alt="FSC C209630 certified responsible forestry badge"
                   width={1024}
                   height={1525}
@@ -153,9 +154,9 @@ export function Footer({ onOpenQuote, onOpenCookieSettings }) {
             <FooterNavLink href="/#export" className="hover:text-white transition">Global Export</FooterNavLink>
             <FooterNavLink href="/#blog" className="hover:text-white transition">Blog</FooterNavLink>
             <FooterNavLink href="/#contact" className="hover:text-white transition">Contact</FooterNavLink>
-            <a href="/privacy-policy/" className="hover:text-white transition">Privacy Policy</a>
-            <a href="/terms-and-conditions/" className="hover:text-white transition">Terms &amp; Conditions</a>
-            <a href="/sitemap/" className="hover:text-white transition">Sitemap</a>
+            <a href={assetUrl('/privacy-policy/')} className="hover:text-white transition">Privacy Policy</a>
+            <a href={assetUrl('/terms-and-conditions/')} className="hover:text-white transition">Terms &amp; Conditions</a>
+            <a href={assetUrl('/sitemap/')} className="hover:text-white transition">Sitemap</a>
             {onOpenCookieSettings && (
               <button
                 type="button"

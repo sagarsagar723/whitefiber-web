@@ -1,4 +1,5 @@
 import React from 'react';
+import { assetUrl } from '../utils/assetUrl';
 
 export function BrandLogo({ dark = false, compact = false }) {
   return (
@@ -10,7 +11,7 @@ export function BrandLogo({ dark = false, compact = false }) {
       }
     >
       <img
-        src="/images/whitefiber-logo.png"
+        src={assetUrl('/images/whitefiber-logo.png')}
         alt="WhiteFiber — Sustainable Living"
         width={1024}
         height={616}

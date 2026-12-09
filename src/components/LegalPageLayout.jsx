@@ -2,6 +2,7 @@ import React from 'react';
 import { ArrowLeft, Mail, ShieldCheck } from 'lucide-react';
 import { COMPANY_INFO } from '../data/siteData';
 import { LEGAL_EFFECTIVE_DATE } from '../data/legalData';
+import { assetUrl } from '../utils/assetUrl';
 
 export function LegalPageLayout({
   badge,
@@ -16,7 +17,7 @@ export function LegalPageLayout({
     <section className="bg-[#FAF8F4] py-12 sm:py-16">
       <div className="mx-auto max-w-4xl px-4 sm:px-6">
         <a
-          href="/"
+          href={assetUrl('/')}
           className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#1B6B44] hover:underline"
         >
           <ArrowLeft className="h-3.5 w-3.5" />

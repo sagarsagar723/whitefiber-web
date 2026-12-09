@@ -5,6 +5,7 @@ import '../index.css';
 import { PageShell } from '../components/PageShell';
 import { PRODUCT_CATEGORIES } from '../data/siteData';
 import { BLOG_POSTS } from '../data/blogData';
+import { assetUrl } from '../utils/assetUrl';
 
 const SITE_PAGES = [
   {
@@ -53,7 +54,7 @@ function SitemapPage() {
       <section className="bg-[#FAF8F4] py-12 sm:py-16">
         <div className="mx-auto max-w-5xl px-4 sm:px-6">
           <a
-            href="/"
+            href={assetUrl('/')}
             className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#1B6B44] hover:underline"
           >
             <ArrowLeft className="h-3.5 w-3.5" />
@@ -87,7 +88,7 @@ function SitemapPage() {
                   {SITE_PAGES.map((page) => (
                   <li key={page.href} className="rounded-[18px] border border-[#E5E2DA] bg-[#FAF8F4] p-3.5">
                     <a
-                      href={page.href}
+                      href={assetUrl(page.href)}
                       className="inline-flex items-center gap-1 text-sm font-bold text-[#1B6B44] hover:underline"
                     >
                       {page.title}
@@ -104,7 +105,7 @@ function SitemapPage() {
                 <ul className="mt-2.5 space-y-2 text-xs font-semibold text-[#141B17]">
                   {BLOG_POSTS.map((post) => (
                     <li key={post.slug}>
-                      <a href={`/?article=${post.slug}#blog`} className="hover:text-[#1B6B44] hover:underline">
+                      <a href={assetUrl(`/?article=${post.slug}#blog`)} className="hover:text-[#1B6B44] hover:underline">
                         {post.title}
                       </a>
                     </li>
@@ -126,7 +127,7 @@ function SitemapPage() {
                   {HOME_SECTIONS.map((sec) => (
                     <li key={sec.href}>
                       <a
-                        href={sec.href}
+                        href={assetUrl(sec.href)}
                         className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#141B17] hover:text-[#1B6B44] hover:underline"
                       >
                         <span className="h-1.5 w-1.5 rounded-full bg-[#1B6B44]" />
@@ -142,7 +143,7 @@ function SitemapPage() {
                   <ul className="mt-2 grid grid-cols-2 gap-2 text-xs font-semibold text-[#141B17]">
                     {PRODUCT_CATEGORIES.map((cat) => (
                       <li key={cat.id} className="rounded-xl bg-[#FAF8F4] px-3 py-2">
-                        <a href="/#products" className="hover:text-[#1B6B44]">
+                        <a href={assetUrl('/#products')} className="hover:text-[#1B6B44]">
                           {cat.name}
                         </a>
                       </li>
@@ -163,7 +164,7 @@ function SitemapPage() {
                   {CRAWL_FILES.map((file) => (
                     <li key={file.href} className="rounded-xl border border-[#E5E2DA] bg-[#FAF8F4] px-3.5 py-2.5">
                       <a
-                        href={file.href}
+                        href={assetUrl(file.href)}
                         className="inline-flex items-center gap-1 text-xs font-bold text-[#1B6B44] hover:underline"
                       >
                         <ShieldCheck className="h-3.5 w-3.5" />
