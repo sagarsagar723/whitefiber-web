@@ -1,13 +1,12 @@
 import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
+import tailwindcss from '@tailwindcss/vite'
+import { resolve } from 'path'
 
-const rawBase = process.env.VITE_BASE_PATH || '/';
-const base = rawBase.endsWith('/') ? rawBase : `${rawBase}/`;
+const rawBase = process.env.VITE_BASE_PATH || '/whitefiber-web/'
+const base = rawBase.endsWith('/') ? rawBase : `${rawBase}/`
 
 export default defineConfig({
-  plugins: [react()],
-  base: '/whitefiber-web/',
-
   base,
   plugins: [react(), tailwindcss()],
   build: {
@@ -20,4 +19,5 @@ export default defineConfig({
       },
     },
   },
-});
+})
+
