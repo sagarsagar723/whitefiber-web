@@ -79,16 +79,30 @@ export function LeadCaptureSection({ sampleSelection }) {
                     </div>
                   </div>
 
-                  <a
-                    href={`tel:${COMPANY_INFO.plantPhone.replace(/\s+/g, '')}`}
-                    className="flex items-center gap-3 rounded-[18px] border border-[#E5E2DA] bg-[#FAF8F4] p-4 transition hover:border-[#1B6B44]/40"
-                  >
-                    <Factory className="h-4 w-4 text-[#1B6B44]" />
-                    <div>
-                      <div className="text-xs font-semibold text-[#4D5952]">Manufacturing Plant Line</div>
-                      <div className="text-sm font-bold text-[#141B17]">{COMPANY_INFO.plantPhone}</div>
+                  <div className="rounded-[18px] border border-[#E5E2DA] bg-[#FAF8F4] p-4 transition hover:border-[#1B6B44]/40">
+                    <div className="flex items-center gap-3 text-xs font-semibold text-[#4D5952]">
+                      <Factory className="h-4 w-4 text-[#1B6B44]" />
+                      <span>Manufacturing Plant Line</span>
                     </div>
-                  </a>
+                    <div className="mt-2.5 flex items-center justify-between gap-2 pl-7">
+                      <a
+                        href={`tel:${COMPANY_INFO.plantPhone.replace(/\s+/g, '')}`}
+                        className="text-sm font-bold text-[#141B17] hover:text-[#1B6B44] transition"
+                      >
+                        {COMPANY_INFO.plantPhone}
+                      </a>
+                      <a
+                        href={`https://wa.me/${COMPANY_INFO.plantPhoneRaw}?text=${encodeURIComponent('Hello WhiteFiber Manufacturing Plant, we would like to inquire about biodegradable export products.')}`}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        aria-label={`Chat on WhatsApp at ${COMPANY_INFO.plantPhone}`}
+                        title={`Chat on WhatsApp (${COMPANY_INFO.plantPhone})`}
+                        className="inline-flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-[#25D366]/15 text-[#1B6B44] hover:bg-[#25D366] hover:text-white transition"
+                      >
+                        <WhatsAppIcon className="h-3.5 w-3.5" />
+                      </a>
+                    </div>
+                  </div>
 
                   <a
                     href={`mailto:${COMPANY_INFO.email}`}

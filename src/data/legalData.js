@@ -103,7 +103,7 @@ export const TERMS_SECTIONS = [
     id: 'compliance',
     title: '4. Certifications & Destination Compliance',
     paragraphs: [
-      'WhiteFiber manufactures and supplies packaging lines conforming to referenced material standards (including FSC® C209630 virgin/kraft fiber sourcing, EN 13432 compostability, and BPI-compliant specifications where stated).',
+      'WhiteFiber manufactures and supplies packaging lines conforming to agreed material specifications (including PFAS-free food-contact safety, plastic-free aqueous barriers, and biodegradable fiber standards where stated).',
       'Because single-use plastic regulations, labeling mandates, and import customs rules vary by country and municipality, buyers are responsible for verifying that selected SKU specifications and artwork meet destination market requirements prior to final production approval.',
     ],
   },

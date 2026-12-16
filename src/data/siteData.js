@@ -9,14 +9,11 @@ export const COMPANY_INFO = {
   hqPhoneRaw: '919727974535',
   hqPhones: [
     { display: '+91 97279 74535', raw: '919727974535' },
-    { display: '+91 83206 80480', raw: '918320680480' },
-    { display: '+91 94085 26743', raw: '919408526743' },
   ],
-  plantPhone: '+91 99790 27910',
-  plantPhoneRaw: '919979027910',
+  plantPhone: '+91 94085 26743',
+  plantPhoneRaw: '919408526743',
   hqAddress: 'Shop No. 34, Titanium Plaza, 8A-NH, At. Lalpar, Morbi, Gujarat 363642, India',
   plantAddress: '8A-NH, At. Lalpar, Morbi, Gujarat 363642, India',
-  fscCode: 'FSC® C209630',
   nearestPorts: 'Mundra Port & Pipavav Port, Gujarat',
 };
 
@@ -24,24 +21,24 @@ export const HERO_METRICS = [
   { value: '10+', label: 'Export Product Lines', detail: 'Tableware, cups, bags & tissue lines' },
   { value: '50+', label: 'Global B2B Partners', detail: 'Distributors, QSRs & retail chains' },
   { value: '10+', label: 'Exporting Countries', detail: 'Across 6 continents worldwide' },
-  { value: '3+', label: 'Eco Certifications', detail: 'FSC® C209630, EN 13432 & BPI' },
+  { value: '100%', label: 'Plastic-Free Fiber', detail: 'PFAS-free bagasse & aqueous cups' },
 ];
 
 export const CERTIFICATIONS = [
   {
-    code: 'FSC® C209630',
-    title: 'Forest Stewardship Council',
-    description: 'Verified responsible pulp & virgin kraft fiber sourcing for paper bags and tissue lines.',
+    code: 'PFAS-Free',
+    title: 'Food-Contact Safety',
+    description: 'Zero intentionally added PFAS, plastic-free aqueous barriers, and chlorine-free tissue processing.',
   },
   {
-    code: 'EN 13432',
-    title: 'European Compostability Standard',
-    description: 'Certified biodegradation within 60–90 days in commercial composting environments.',
+    code: '60–90 Days',
+    title: 'Commercial Compostability',
+    description: '100% sugarcane bagasse, virgin kraft, and sustainable paperboard engineered for rapid biodegradation.',
   },
   {
-    code: 'BPI Compliant',
-    title: 'Biodegradable Products Institute',
-    description: 'Meets North American compostable foodservice safety and PFAS-free packaging standards.',
+    code: 'Batch QC',
+    title: 'Pre-Shipment Export Testing',
+    description: 'Verified GSM weight, hot oil/water leak holdout, and moisture testing before FOB/CIF dispatch.',
   },
 ];
 
@@ -161,7 +158,7 @@ export const PRODUCT_CATEGORIES = [
     ],
     specs: [
       { label: 'Raw Material', value: '100% Sugarcane Bagasse Pulp' },
-      { label: 'Compliance', value: 'EN 13432 & BPI Grade' },
+      { label: 'Food Safety', value: 'PFAS-Free & Compostable' },
       { label: 'Customization', value: 'Custom Embossing & Sleeve Branding' },
       { label: 'Export MOQ', value: '1 × 20ft FCL (Mixed SKUs Available)' },
     ],
@@ -248,7 +245,7 @@ export const PRODUCT_CATEGORIES = [
     id: 'bags',
     name: 'Virgin & Kraft Paper Bags',
     shortName: 'Paper Bags',
-    badge: 'FSC® C209630 Fiber',
+    badge: 'Virgin & Kraft Fiber',
     headline: 'Heavy-Duty Retail, Grocery & Takeaway Kraft Bags',
     summary:
       'High-tensile kraft carrier bags engineered for supermarket chains, apparel brands, pharmacies, and food delivery fleets requiring crisp logo printability.',
@@ -256,14 +253,14 @@ export const PRODUCT_CATEGORIES = [
     imageWidth: 1024,
     imageHeight: 1024,
     imageAlt:
-      'FSC C209630 certified virgin and recycled kraft carrier paper bags with flat and twisted handles',
+      'Virgin and recycled kraft carrier paper bags with flat and twisted handles',
     images: [
       {
         src: '/images/product-bags.jpg',
         width: 1024,
         height: 1024,
         label: 'Kraft & Virgin Carrier Bags',
-        alt: 'FSC C209630 certified virgin and recycled kraft carrier paper bags with flat and twisted handles',
+        alt: 'Virgin and recycled kraft carrier paper bags with flat and twisted handles',
       },
       {
         src: '/images/bags/bags-kraft-trio.jpg',
@@ -519,14 +516,14 @@ export const EXPORT_REGIONS = [
     id: 'north-america',
     name: 'USA & North America',
     terms: 'FOB / CIF Los Angeles, Savannah, Newark, Houston',
-    focus: 'PFAS-free BPI-grade sugarcane bagasse clamshells, meal trays & custom kraft takeout bags.',
+    focus: 'PFAS-free sugarcane bagasse clamshells, meal trays & custom kraft takeout bags.',
     buyers: 'US Foodservice Distributors, QSR Chains, Meal Prep Brands',
   },
   {
     id: 'europe',
     name: 'Europe & UK',
     terms: 'FOB / CIF Rotterdam, Felixstowe, Hamburg, Antwerp',
-    focus: 'EU SUP Directive compliant plastic-free aqueous cups, EN 13432 bagasse & FSC® kraft bags.',
+    focus: 'EU SUP Directive compliant plastic-free aqueous cups, compostable bagasse & kraft bags.',
     buyers: 'European Supermarket Chains, Eco Wholesalers, Cafe Groups',
   },
   {

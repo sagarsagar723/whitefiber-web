@@ -59,8 +59,8 @@ export function Hero({ onOpenQuote, onOpenCatalog }) {
             {/* Trust Verification Strip */}
             <div className="mt-8 grid grid-cols-2 gap-x-4 gap-y-2.5 border-t border-[#E5E2DA] pt-6 sm:grid-cols-3">
               {[
-                `${COMPANY_INFO.fscCode} Certified`,
-                'EN 13432 & BPI Grade',
+                '100% Sugarcane & Virgin Fiber',
+                'PFAS-Free Food Contact',
                 'No PE / PLA Cup Lining',
                 '60–90 Day Compostable',
                 'Custom OEM Branding',

@@ -23,7 +23,7 @@ const HOME_SCHEMA = {
       logo: 'https://whitefiber.in/images/whitefiber-logo.png',
       image: 'https://whitefiber.in/og-image.png',
       description:
-        'Biodegradable product manufacturer and OEM trading house in Morbi, Gujarat, India exporting PFAS-free sugarcane bagasse tableware, plastic-free aqueous paper cups, FSC C209630 kraft paper bags, and chlorine-free tissue products to the USA, Europe, and Middle East.',
+        'Biodegradable product manufacturer and OEM trading house in Morbi, Gujarat, India exporting PFAS-free sugarcane bagasse tableware, plastic-free aqueous paper cups, virgin and recycled kraft paper bags, and chlorine-free tissue products to the USA, Europe, and Middle East.',
       areaServed: [
         'United States',
         'United Kingdom',
@@ -57,7 +57,7 @@ const HOME_SCHEMA = {
         {
           '@type': 'ContactPoint',
           contactType: 'sales',
-          telephone: '+91-99790-27910',
+          telephone: '+91-94085-26743',
           email: 'sales@whitefiber.in',
           areaServed: 'Worldwide',
         },
@@ -134,7 +134,7 @@ export default function App() {
     <>
       <SEO
         title="WhiteFiber | Biodegradable Product Manufacturer & OEM Trading House"
-        description="Biodegradable packaging manufacturer & OEM exporter in India—BPI & EN 13432 bagasse, plastic-free cups, kraft bags & tissues for USA, EU & Middle East."
+        description="Biodegradable packaging manufacturer & OEM exporter in India—PFAS-free bagasse, plastic-free cups, kraft bags & tissues for USA, EU & Middle East."
         path="/"
         ogType="website"
         ogImageAlt="WhiteFiber — Sustainable Living | Biodegradable Product Manufacturer & OEM Trading House"

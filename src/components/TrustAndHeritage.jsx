@@ -65,28 +65,17 @@ export function TrustAndHeritage() {
             </div>
           </div>
 
-          {/* Certifications Card with Authentic FSC® C209630 Badge */}
+          {/* Quality & Material Standards Card */}
           <div className="lg:col-span-6">
             <div className="rounded-[24px] border border-[#DCE0DA] bg-[#11221B] p-6 text-white">
-              <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b border-white/10 pb-6">
-                <div>
-                  <div className="inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-wider text-[#84D8AA]">
-                    <ShieldCheck className="h-4 w-4" />
-                    Compliance &amp; Certifications
-                  </div>
-                  <h3 className="mt-1 font-display text-xl font-bold">
-                    Audit-Ready Eco Standards
-                  </h3>
+              <div className="border-b border-white/10 pb-6">
+                <div className="inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-wider text-[#84D8AA]">
+                  <ShieldCheck className="h-4 w-4" />
+                  Quality &amp; Material Standards
                 </div>
-                <div className="shrink-0 overflow-hidden rounded-xl bg-white p-2 w-24 sm:w-28">
-                  <img
-                    src={assetUrl('/images/fsc-badge.jpg')}
-                    alt="FSC C209630 certification badge — The mark of responsible forestry"
-                    width={1024}
-                    height={1525}
-                    className="h-auto w-full object-contain"
-                  />
-                </div>
+                <h3 className="mt-1 font-display text-xl font-bold">
+                  Export-Grade Biodegradable Specs
+                </h3>
               </div>
 
               <div className="mt-6 space-y-4">

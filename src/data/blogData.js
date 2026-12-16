@@ -120,7 +120,7 @@ export const BLOG_POSTS = [
         bullets: [
           'Light Bakery & Pastry SOS Bags (80–100 GSM): Square-bottom self-opening sacks without handles, suited for 1–2.5 kg dry loads such as pastries, sandwiches, and counter pickups.',
           'Flat-Folded Handle QSR Bags (100–130 GSM): Wide-gusset carrier bags designed so food containers sit flat rather than tipping sideways. Ideal for 3–5 kg combo meals and delivery dispatch.',
-          'Twisted-Rope Handle Retail & Heavy Takeout Bags (120–160 GSM): Crafted from high-tensile FSC® C209630 virgin or recycled kraft paper with internal patch-reinforced twisted handles, supporting 5–8 kg static and dynamic carry loads across multi-drink orders.',
+          'Twisted-Rope Handle Retail & Heavy Takeout Bags (120–160 GSM): Crafted from high-tensile virgin or recycled kraft paper with internal patch-reinforced twisted handles, supporting 5–8 kg static and dynamic carry loads across multi-drink orders.',
         ],
       },
       {
@@ -191,7 +191,7 @@ export const BLOG_POSTS = [
         bullets: [
           'Roll Core Diameters: Standard guest-room toilet rolls typically use 38–45 mm cardboard cores, whereas commercial washroom jumbo rolls and center-pull kitchen dispensers require 60–76 mm cores (or coreless center-pull formats).',
           'Interfold Napkins & Hand Towels: Verify whether dispensers take M-fold, Z-fold, C-fold, or tall-fold sheets, and check folded width within ±2 mm tolerance.',
-          'OEM Retail & Hotel Packaging: WhiteFiber supplies custom-printed facial tissue boxes, kraft-wrapped napkin packs, and poly-wrapped multi-packs under FSC® C209630 fiber compliance—easily consolidated in 20ft or 40ft HQ containers alongside bagasse tableware and paper cups.',
+          'OEM Retail & Hotel Packaging: WhiteFiber supplies custom-printed facial tissue boxes, kraft-wrapped napkin packs, and poly-wrapped multi-packs under sustainable virgin and recycled fiber sourcing—easily consolidated in 20ft or 40ft HQ containers alongside bagasse tableware and paper cups.',
         ],
       },
     ],
@@ -362,7 +362,7 @@ export const BLOG_POSTS = [
     title:
       'Decoding Compostable Packaging Certifications: BPI, EN 13432, and FSC Explained for Importers',
     metaDescription:
-      'Understand what EN 13432, BPI, and FSC C209630 certifications cover, how to spot greenwashing, and how buyers verify authentic export documentation.',
+      'Understand what EN 13432, BPI, and FSC® certifications cover, how to spot greenwashing, and how buyers verify authentic export documentation.',
     excerpt:
       'Cut through vague biodegradable claims: what European EN 13432, North American BPI, and FSC® chain-of-custody standards actually test and require at customs.',
     datePublished: '2026-12-04',
@@ -376,7 +376,7 @@ export const BLOG_POSTS = [
       'Healthy green plant shoots growing in rich dark composted soil representing verified EN 13432 biodegradation',
     keywords: [
       'EN 13432 vs BPI certification',
-      'FSC C209630 packaging',
+      'FSC kraft packaging',
       'verify compostable lab reports',
       'avoid packaging greenwashing',
     ],
@@ -396,7 +396,7 @@ export const BLOG_POSTS = [
         bullets: [
           'EN 13432 (Europe & UK): Requires at least 90% biodegradation within 180 days (and 90% physical disintegration within 12 weeks / 60–90 days in commercial composting) with strict limits on zinc, copper, lead, and zero toxic residue affecting soil germination.',
           'BPI Compliant (North America): Verifies ASTM D6400 / D6868 compostability alongside strict elimination of intentionally added PFAS (fluorinated grease-barrier chemicals), required by major U.S. foodservice chains and state mandates.',
-          'FSC® C209630 (Forest Stewardship Council): Verifies responsible fiber sourcing and chain-of-custody integrity for virgin kraft bags, food-grade paperboards, and hygiene tissue lines.',
+          'FSC® (Forest Stewardship Council): Verifies responsible fiber sourcing and chain-of-custody integrity for virgin kraft bags, food-grade paperboards, and hygiene tissue lines.',
         ],
       },
       {
@@ -655,7 +655,7 @@ export const BLOG_POSTS = [
         bullets: [
           'Guest Rooms & Executive Suites: Specify 100% virgin ECF 2-ply facial tissue boxes (14–16 GSM/ply) and 2- or 3-ply embossed toilet rolls with 38–45 mm cores for premium softness and zero lint.',
           'Restaurants & Banquet Dining: Use 2-ply virgin ECF cocktail and dinner napkins (16–20 GSM/ply) with clean edge embossing and optional Pantone logo printing.',
-          'Public Restrooms & Commercial Kitchens: Deploy FSC® C209630 virgin or certified recycled jumbo toilet rolls (60–76 mm cores) and high-wet-strength kitchen towel rolls to cut housekeeping refill frequency.',
+          'Public Restrooms & Commercial Kitchens: Deploy virgin or certified recycled jumbo toilet rolls (60–76 mm cores) and high-wet-strength kitchen towel rolls to cut housekeeping refill frequency.',
         ],
       },
       {

@@ -113,13 +113,23 @@ export function Footer({ onOpenQuote, onOpenCookieSettings }) {
                 <Factory className="mt-0.5 h-4 w-4 shrink-0 text-[#84D8AA]" />
                 <span>{COMPANY_INFO.plantAddress}</span>
               </li>
-              <li>
+              <li className="flex items-center gap-2">
                 <a
                   href={`tel:${COMPANY_INFO.plantPhone.replace(/\s+/g, '')}`}
                   className="inline-flex items-center gap-2 hover:text-white transition"
                 >
                   <Phone className="h-4 w-4 text-[#84D8AA]" />
                   <span>{COMPANY_INFO.plantPhone}</span>
+                </a>
+                <a
+                  href={`https://wa.me/${COMPANY_INFO.plantPhoneRaw}?text=${encodeURIComponent('Hello WhiteFiber Manufacturing Plant, we would like to inquire about biodegradable export products.')}`}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label={`WhatsApp ${COMPANY_INFO.plantPhone}`}
+                  title={`Chat on WhatsApp (${COMPANY_INFO.plantPhone})`}
+                  className="inline-flex items-center justify-center rounded-full p-1 text-[#25D366] hover:bg-white/10 transition"
+                >
+                  <WhatsAppIcon className="h-3.5 w-3.5" />
                 </a>
               </li>
               <li>
@@ -137,24 +147,14 @@ export function Footer({ onOpenQuote, onOpenCookieSettings }) {
 
           <div>
             <h3 className="font-display text-sm font-bold text-white uppercase tracking-wider">
-              Certifications
+              Export &amp; Quality
             </h3>
-            <div className="mt-4 flex items-center gap-4">
-              <div className="w-20 overflow-hidden rounded-xl bg-white p-1.5">
-                <img
-                  src={assetUrl('/images/fsc-badge.jpg')}
-                  alt="FSC C209630 certified responsible forestry badge"
-                  width={1024}
-                  height={1525}
-                  className="h-auto w-full object-contain"
-                />
-              </div>
-              <div className="text-xs space-y-1 text-[#B5C6BD]">
-                <div className="font-semibold text-white">{COMPANY_INFO.fscCode}</div>
-                <div>EN 13432 Compostable</div>
-                <div>BPI Compliant Materials</div>
-              </div>
-            </div>
+            <ul className="mt-4 space-y-2 text-xs text-[#B5C6BD]">
+              <li className="font-semibold text-white">100% Biodegradable Fiber</li>
+              <li>PFAS-Free &amp; Plastic-Free</li>
+              <li>FOB Mundra &amp; Pipavav</li>
+              <li>Mixed-SKU 20ft / 40ft FCL</li>
+            </ul>
           </div>
         </div>
 

@@ -41,10 +41,8 @@ export function Navbar({ onOpenQuote, onOpenCatalog, sampleCount }) {
           <div className="flex items-center gap-4">
             <span className="inline-flex items-center gap-1.5 font-medium text-[#84D8AA]">
               <span className="h-1.5 w-1.5 rounded-full bg-[#84D8AA]" />
-              {COMPANY_INFO.fscCode} • EN 13432 • BPI Compliant
+              Manufacturing &amp; OEM Trading House • Morbi, Gujarat, India
             </span>
-            <span className="text-white/30">|</span>
-            <span>Manufacturing &amp; OEM Trading House • Morbi, Gujarat, India</span>
           </div>
           <div className="flex items-center gap-5">
             <a
