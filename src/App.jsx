@@ -57,7 +57,7 @@ const HOME_SCHEMA = {
         {
           '@type': 'ContactPoint',
           contactType: 'sales',
-          telephone: '+91-94085-26743',
+          telephone: '+91-99790-27910',
           email: 'sales@whitefiber.in',
           areaServed: 'Worldwide',
         },

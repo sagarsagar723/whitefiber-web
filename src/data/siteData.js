@@ -10,8 +10,8 @@ export const COMPANY_INFO = {
   hqPhones: [
     { display: '+91 97279 74535', raw: '919727974535' },
   ],
-  plantPhone: '+91 94085 26743',
-  plantPhoneRaw: '919408526743',
+  plantPhone: '+91 99790 27910',
+  plantPhoneRaw: '919979027910',
   hqAddress: 'Shop No. 34, Titanium Plaza, 8A-NH, At. Lalpar, Morbi, Gujarat 363642, India',
   plantAddress: '8A-NH, At. Lalpar, Morbi, Gujarat 363642, India',
   nearestPorts: 'Mundra Port & Pipavav Port, Gujarat',
