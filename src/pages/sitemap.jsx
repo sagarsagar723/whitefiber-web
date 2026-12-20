@@ -9,14 +9,14 @@ import { assetUrl } from '../utils/assetUrl';
 
 const SITE_PAGES = [
   {
-    title: 'WhiteFiber Home',
+    title: 'WhiteFiber Industries Home',
     href: '/',
     description: 'Overview of biodegradable packaging manufacturing, OEM private label, global export network, buyer guides, and RFQ form.',
   },
   {
     title: 'Privacy Policy',
     href: '/privacy-policy/',
-    description: 'How WhiteFiber handles B2B inquiry data, cookie consent preferences, and GDPR / CCPA rights.',
+    description: 'How WhiteFiber Industries handles B2B inquiry data, cookie consent preferences, and GDPR / CCPA rights.',
   },
   {
     title: 'Terms & Conditions',
@@ -26,7 +26,7 @@ const SITE_PAGES = [
   {
     title: 'HTML Sitemap',
     href: '/sitemap/',
-    description: 'Complete directory of WhiteFiber pages, product sections, and search engine crawl files.',
+    description: 'Complete directory of WhiteFiber Industries pages, product sections, and search engine crawl files.',
   },
 ];
 
@@ -58,7 +58,7 @@ function SitemapPage() {
             className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#1B6B44] hover:underline"
           >
             <ArrowLeft className="h-3.5 w-3.5" />
-            Back to WhiteFiber Home
+            Back to WhiteFiber Industries Home
           </a>
 
           <div className="mt-5">

@@ -69,7 +69,7 @@ export function Navbar({ onOpenQuote, onOpenCatalog, sampleCount }) {
         className="border-b border-[#E5E2DA] glass-nav"
       >
         <div className="mx-auto flex h-[72px] max-w-7xl items-center justify-between px-4 sm:px-6">
-          <NavItemLink href="/" aria-label="WhiteFiber Home" className="shrink-0">
+          <NavItemLink href="/" aria-label="WhiteFiber Industries Home" className="shrink-0">
             <BrandLogo compact />
           </NavItemLink>
 

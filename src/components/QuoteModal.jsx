@@ -33,7 +33,7 @@ export function QuoteModal({ isOpen, onClose, initialProducts = [], initialInqui
 
         <div className="pr-10 mb-5">
           <span className="font-mono text-[11px] font-semibold uppercase tracking-widest text-[#1B6B44]">
-            WhiteFiber Export Desk
+            WhiteFiber Industries Export Desk
           </span>
           <h3 className="mt-1 font-display text-xl sm:text-2xl font-extrabold text-[#141B17]">
             Request Factory-Direct Quote or Sample Kit

@@ -6,7 +6,7 @@ import { WhatsAppIcon } from './WhatsAppIcon';
 
 export function LeadCaptureSection({ sampleSelection }) {
   const whatsappDirect = `https://wa.me/${COMPANY_INFO.hqPhoneRaw}?text=${encodeURIComponent(
-    'Hello WhiteFiber Export Desk, we would like to request FOB/CIF pricing and product details.'
+    'Hello WhiteFiber Industries Export Desk, we would like to request FOB/CIF pricing and product details.'
   )}`;
 
   return (
@@ -64,7 +64,7 @@ export function LeadCaptureSection({ sampleSelection }) {
                           </a>
                           <a
                             href={`https://wa.me/${phone.raw}?text=${encodeURIComponent(
-                              'Hello WhiteFiber Headquarters, we would like to inquire about biodegradable export products.'
+                              'Hello WhiteFiber Industries Headquarters, we would like to inquire about biodegradable export products.'
                             )}`}
                             target="_blank"
                             rel="noopener noreferrer"
@@ -92,7 +92,7 @@ export function LeadCaptureSection({ sampleSelection }) {
                         {COMPANY_INFO.plantPhone}
                       </a>
                       <a
-                        href={`https://wa.me/${COMPANY_INFO.plantPhoneRaw}?text=${encodeURIComponent('Hello WhiteFiber Manufacturing Plant, we would like to inquire about biodegradable export products.')}`}
+                        href={`https://wa.me/${COMPANY_INFO.plantPhoneRaw}?text=${encodeURIComponent('Hello WhiteFiber Industries Manufacturing Plant, we would like to inquire about biodegradable export products.')}`}
                         target="_blank"
                         rel="noopener noreferrer"
                         aria-label={`Chat on WhatsApp at ${COMPANY_INFO.plantPhone}`}

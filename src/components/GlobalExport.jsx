@@ -78,7 +78,7 @@ export function GlobalExport({ onOpenQuote }) {
             <div className="overflow-hidden rounded-[24px] border border-[#E5E2DA] bg-[#FAF8F4] shadow-sm">
               <img
                 src={assetUrl('/images/export-facility.jpg')}
-                alt="Global container export logistics from WhiteFiber Morbi Gujarat"
+                alt="Global container export logistics from WhiteFiber Industries Morbi Gujarat"
                 width={760}
                 height={443}
                 className="aspect-[16/10] w-full object-cover"

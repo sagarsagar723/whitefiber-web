@@ -4,7 +4,7 @@ import { COMPANY_INFO } from '../data/siteData';
 
 export function FloatingActions({ onOpenQuote }) {
   const whatsappUrl = `https://wa.me/${COMPANY_INFO.hqPhoneRaw}?text=${encodeURIComponent(
-    'Hi WhiteFiber team, I am interested in bulk/OEM eco-packaging pricing.'
+    'Hi WhiteFiber Industries team, I am interested in bulk/OEM eco-packaging pricing.'
   )}`;
 
   return (
@@ -14,7 +14,7 @@ export function FloatingActions({ onOpenQuote }) {
         href={whatsappUrl}
         target="_blank"
         rel="noopener noreferrer"
-        aria-label="Chat on WhatsApp with WhiteFiber Export Desk"
+        aria-label="Chat on WhatsApp with WhiteFiber Industries Export Desk"
         className="fixed bottom-6 right-6 z-40 hidden lg:inline-flex items-center gap-2.5 rounded-full bg-[#1B6B44]/90 px-4 py-3 text-xs font-bold text-white shadow-xl shadow-[#11221B]/30 [backdrop-filter:blur(20px)_saturate(180%)] transition hover:bg-[#145334] no-print"
       >
         <MessageCircle className="h-4 w-4" />

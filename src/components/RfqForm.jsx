@@ -64,7 +64,7 @@ export function RfqForm({
 
   const buildSummaryText = (refCode) => {
     return [
-      `WhiteFiber B2B Inquiry (${refCode})`,
+      `WhiteFiber Industries B2B Inquiry (${refCode})`,
       `Type: ${inquiryType}`,
       `Name: ${name}${company ? ` (${company})` : ''}`,
       `Email: ${email}`,

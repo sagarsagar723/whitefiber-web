@@ -19,7 +19,7 @@ export function CatalogModal({ isOpen, onClose, onOpenQuote }) {
     <div
       role="dialog"
       aria-modal="true"
-      aria-label="WhiteFiber B2B Product Specification Catalog"
+      aria-label="WhiteFiber Industries B2B Product Specification Catalog"
       className="fixed inset-0 z-50 flex items-center justify-center p-4 glass-backdrop print:static print:block print:bg-white print:p-0 print:[backdrop-filter:none]"
     >
       <div className="relative max-h-[92vh] w-full max-w-4xl overflow-y-auto rounded-[18px] border border-[#DCE0DA] bg-white p-6 shadow-2xl print:flex print:min-h-[99vh] print:max-h-none print:max-w-none print:flex-col print:justify-between print:overflow-visible print:rounded-none print:border-0 print:px-9 print:py-7 print:shadow-none">
@@ -28,7 +28,7 @@ export function CatalogModal({ isOpen, onClose, onOpenQuote }) {
             <div>
               <BrandLogo compact />
               <p className="mt-2.5 font-display text-sm font-bold text-[#141B17] print:mt-2 print:text-[13px]">
-                WhiteFiber | Biodegradable Packaging Manufacturer - INDIA
+                WhiteFiber Industries | Biodegradable Packaging Manufacturer - INDIA
               </p>
               <p className="mt-0.5 text-xs text-[#4D5952] print:text-[11px]">
                 B2B Export Specification Dossier • Morbi, Gujarat, India
@@ -125,7 +125,7 @@ export function CatalogModal({ isOpen, onClose, onOpenQuote }) {
         <div className="hidden print:flex items-center justify-between gap-4 rounded-xl bg-[#11221B] px-5 py-3.5 mt-4 text-white">
           <div>
             <div className="font-display text-xs font-bold">
-              WhiteFiber — Sustainable Living • Factory-Direct Global Exports
+              WhiteFiber Industries — Sustainable Living • Factory-Direct Global Exports
             </div>
             <div className="mt-0.5 text-[10.5px] text-[#C5D3CB]">
               Ports: {COMPANY_INFO.nearestPorts} • Mixed-SKU 20ft FCL &amp; 40ft HQ Containers

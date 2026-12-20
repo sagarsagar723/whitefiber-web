@@ -17,7 +17,7 @@ const HOME_SCHEMA = {
     {
       '@type': 'Organization',
       '@id': 'https://whitefiber.in/#organization',
-      name: 'WhiteFiber',
+      name: 'WhiteFiber Industries',
       alternateName: 'White Fiber',
       url: 'https://whitefiber.in/',
       logo: 'https://whitefiber.in/images/whitefiber-logo.png',
@@ -36,7 +36,7 @@ const HOME_SCHEMA = {
       ],
       hasOfferCatalog: {
         '@type': 'OfferCatalog',
-        name: 'WhiteFiber Biodegradable Export Packaging Catalog',
+        name: 'WhiteFiber Industries Biodegradable Export Packaging Catalog',
         itemListElement: [
           { '@type': 'Offer', itemOffered: { '@type': 'Product', name: 'Sugarcane Bagasse Tableware' } },
           { '@type': 'Offer', itemOffered: { '@type': 'Product', name: 'Biodegradable Aqueous Paper Cups' } },
@@ -75,7 +75,7 @@ const HOME_SCHEMA = {
       '@type': 'WebSite',
       '@id': 'https://whitefiber.in/#website',
       url: 'https://whitefiber.in/',
-      name: 'WhiteFiber',
+      name: 'WhiteFiber Industries',
       description:
         'Sustainable Living — Biodegradable Product Manufacturer & OEM Trading House crafting plastic-free bagasse tableware, aqueous paper cups, kraft bags, and chlorine-free tissues.',
       publisher: {
@@ -133,11 +133,11 @@ export default function App() {
   const renderHomeContent = (openCatalog) => (
     <>
       <SEO
-        title="WhiteFiber | Biodegradable Product Manufacturer & OEM Trading House"
+        title="WhiteFiber Industries | Biodegradable Product Manufacturer & OEM Trading House"
         description="Biodegradable packaging manufacturer & OEM exporter in India—PFAS-free bagasse, plastic-free cups, kraft bags & tissues for USA, EU & Middle East."
         path="/"
         ogType="website"
-        ogImageAlt="WhiteFiber — Sustainable Living | Biodegradable Product Manufacturer & OEM Trading House"
+        ogImageAlt="WhiteFiber Industries — Sustainable Living | Biodegradable Product Manufacturer & OEM Trading House"
         jsonLd={HOME_SCHEMA}
       />
       <Hero onOpenQuote={handleOpenQuote} onOpenCatalog={openCatalog} />

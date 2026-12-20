@@ -5,7 +5,7 @@ export const PRIVACY_SECTIONS = [
     id: 'controller',
     title: '1. Who We Are & Scope',
     paragraphs: [
-      'WhiteFiber ("WhiteFiber", "we", "our", or "us") is a biodegradable packaging manufacturing and OEM trading house located in Morbi, Gujarat, India. This Privacy Policy explains how we collect, use, store, and protect personal information when you visit https://whitefiber.in, download specification sheets, or submit an export inquiry or sample kit request.',
+      'WhiteFiber Industries ("WhiteFiber Industries", "we", "our", or "us") is a biodegradable packaging manufacturing and OEM trading house located in Morbi, Gujarat, India. This Privacy Policy explains how we collect, use, store, and protect personal information when you visit https://whitefiber.in, download specification sheets, or submit an export inquiry or sample kit request.',
       'This policy is designed to align with applicable data protection laws, including the EU/UK General Data Protection Regulation (GDPR), the California Consumer Privacy Act as amended by the CPRA (CCPA/CPRA), and India’s Digital Personal Data Protection principles.',
     ],
   },
@@ -47,7 +47,7 @@ export const PRIVACY_SECTIONS = [
     id: 'sharing-retention',
     title: '5. Data Sharing, International Transfers & Retention',
     paragraphs: [
-      'WhiteFiber does not sell, rent, or trade your personal information to third parties. When you submit an inquiry, you may choose to send it via WhatsApp or your email client directly to our Morbi export desk.',
+      'WhiteFiber Industries does not sell, rent, or trade your personal information to third parties. When you submit an inquiry, you may choose to send it via WhatsApp or your email client directly to our Morbi export desk.',
       'We may share limited contact or shipping information with trusted logistics couriers (for sample kits), freight forwarders, or IT/hosting providers strictly to fulfill your request under confidentiality safeguards. We retain inquiry records only as long as necessary to service the business relationship or meet statutory trade requirements.',
     ],
   },
@@ -59,14 +59,14 @@ export const PRIVACY_SECTIONS = [
     ],
     bullets: [
       'EEA & UK Residents (GDPR): Right to access, rectify, or erase your personal data; right to restrict or object to processing; right to data portability; and right to withdraw consent at any time without affecting prior lawful processing.',
-      'California Residents (CCPA / CPRA): Right to know what personal information we collect and how we use it; right to request deletion or correction of personal information; and right to non-discrimination for exercising privacy rights. WhiteFiber does not "sell" or "share" personal information for cross-context behavioral advertising.',
+      'California Residents (CCPA / CPRA): Right to know what personal information we collect and how we use it; right to request deletion or correction of personal information; and right to non-discrimination for exercising privacy rights. WhiteFiber Industries does not "sell" or "share" personal information for cross-context behavioral advertising.',
     ],
   },
   {
     id: 'contact',
     title: '7. Contact Our Privacy Desk',
     paragraphs: [
-      'To exercise any GDPR, CCPA, or general data privacy right—or to ask questions about this policy—please contact us at export@whitefiber.in or +91 97279 74535, or write to WhiteFiber, Shop No. 34, Titanium Plaza, 8A-NH, At. Lalpar, Morbi, Gujarat 363642, India.',
+      'To exercise any GDPR, CCPA, or general data privacy right—or to ask questions about this policy—please contact us at export@whitefiber.in or +91 97279 74535, or write to WhiteFiber Industries, Shop No. 34, Titanium Plaza, 8A-NH, At. Lalpar, Morbi, Gujarat 363642, India.',
     ],
   },
 ];
@@ -76,7 +76,7 @@ export const TERMS_SECTIONS = [
     id: 'acceptance',
     title: '1. Acceptance of Terms',
     paragraphs: [
-      'By accessing https://whitefiber.in (the "Website") or submitting a Request for Quotation (RFQ), specification request, or sample kit inquiry to WhiteFiber ("WhiteFiber", "we", "us"), you agree to be bound by these Terms & Conditions on behalf of yourself and the business entity you represent.',
+      'By accessing https://whitefiber.in (the "Website") or submitting a Request for Quotation (RFQ), specification request, or sample kit inquiry to WhiteFiber Industries ("WhiteFiber Industries", "we", "us"), you agree to be bound by these Terms & Conditions on behalf of yourself and the business entity you represent.',
     ],
   },
   {
@@ -87,7 +87,7 @@ export const TERMS_SECTIONS = [
     ],
     bullets: [
       'Non-Binding Inquiry: Submitting an RFQ form, generating a reference ID, or opening a pre-filled WhatsApp/email draft does not create a binding supply contract.',
-      'Formal Confirmation: Pricing, FOB Mundra/Pipavav or CIF destination terms, payment milestones, and production schedules become binding only upon issuance of a formal Proforma Invoice or Sales Contract signed by WhiteFiber.',
+      'Formal Confirmation: Pricing, FOB Mundra/Pipavav or CIF destination terms, payment milestones, and production schedules become binding only upon issuance of a formal Proforma Invoice or Sales Contract signed by WhiteFiber Industries.',
       'Container & MOQ Terms: Standard container volumes (20ft FCL, 40ft HQ) and mixed-SKU allocations are subject to packaging dimensions and container loadability confirmed at quotation.',
     ],
   },
@@ -95,15 +95,15 @@ export const TERMS_SECTIONS = [
     id: 'oem-ip',
     title: '3. OEM Private Label & Intellectual Property',
     paragraphs: [
-      'For custom-printed OEM packaging orders, the buyer represents and warrants that it owns or holds valid commercial licenses for all brand names, logos, artwork, and regulatory markings supplied to WhiteFiber, and indemnifies WhiteFiber against third-party intellectual property claims arising from buyer-supplied artwork.',
-      'All WhiteFiber trademarks, logos, product photography, specification dossiers, and website content remain the intellectual property of WhiteFiber and may not be reproduced or redistributed for competing commercial use without prior written consent.',
+      'For custom-printed OEM packaging orders, the buyer represents and warrants that it owns or holds valid commercial licenses for all brand names, logos, artwork, and regulatory markings supplied to WhiteFiber Industries, and indemnifies WhiteFiber Industries against third-party intellectual property claims arising from buyer-supplied artwork.',
+      'All WhiteFiber Industries trademarks, logos, product photography, specification dossiers, and website content remain the intellectual property of WhiteFiber Industries and may not be reproduced or redistributed for competing commercial use without prior written consent.',
     ],
   },
   {
     id: 'compliance',
     title: '4. Certifications & Destination Compliance',
     paragraphs: [
-      'WhiteFiber manufactures and supplies packaging lines conforming to agreed material specifications (including PFAS-free food-contact safety, plastic-free aqueous barriers, and biodegradable fiber standards where stated).',
+      'WhiteFiber Industries manufactures and supplies packaging lines conforming to agreed material specifications (including PFAS-free food-contact safety, plastic-free aqueous barriers, and biodegradable fiber standards where stated).',
       'Because single-use plastic regulations, labeling mandates, and import customs rules vary by country and municipality, buyers are responsible for verifying that selected SKU specifications and artwork meet destination market requirements prior to final production approval.',
     ],
   },
@@ -111,8 +111,8 @@ export const TERMS_SECTIONS = [
     id: 'liability',
     title: '5. Website Availability & Limitation of Liability',
     paragraphs: [
-      'The Website and downloadable specification sheets are provided on an "as is" and "as available" basis. While we strive for technical accuracy, WhiteFiber makes no warranties regarding uninterrupted website availability or tolerance variations inherent to natural fiber manufacturing.',
-      'To the maximum extent permitted by applicable law, WhiteFiber shall not be liable for any indirect, incidental, special, or consequential damages arising from use of the Website. Liability under any fulfilled supply order is governed exclusively by the executed Sales Contract and applicable Incoterms.',
+      'The Website and downloadable specification sheets are provided on an "as is" and "as available" basis. While we strive for technical accuracy, WhiteFiber Industries makes no warranties regarding uninterrupted website availability or tolerance variations inherent to natural fiber manufacturing.',
+      'To the maximum extent permitted by applicable law, WhiteFiber Industries shall not be liable for any indirect, incidental, special, or consequential damages arising from use of the Website. Liability under any fulfilled supply order is governed exclusively by the executed Sales Contract and applicable Incoterms.',
     ],
   },
   {
@@ -126,7 +126,7 @@ export const TERMS_SECTIONS = [
     id: 'contact',
     title: '7. Legal & Export Contact',
     paragraphs: [
-      'Questions regarding these Terms & Conditions may be directed to export@whitefiber.in (Headquarters & Export Desk) or sales@whitefiber.in (Manufacturing Plant), or by post to WhiteFiber, Shop No. 34, Titanium Plaza, 8A-NH, At. Lalpar, Morbi, Gujarat 363642, India.',
+      'Questions regarding these Terms & Conditions may be directed to export@whitefiber.in (Headquarters & Export Desk) or sales@whitefiber.in (Manufacturing Plant), or by post to WhiteFiber Industries, Shop No. 34, Titanium Plaza, 8A-NH, At. Lalpar, Morbi, Gujarat 363642, India.',
     ],
   },
 ];

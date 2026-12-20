@@ -34,7 +34,7 @@ export function TrustAndHeritage() {
               Direct Manufacturing &amp; OEM Trading Excellence from Morbi
             </h2>
             <p className="mt-4 text-sm sm:text-base leading-relaxed text-[#4D5952]">
-              WhiteFiber is a specialized biodegradable packaging manufacturing and OEM trading
+              WhiteFiber Industries is a specialized biodegradable packaging manufacturing and OEM trading
               house in Morbi, Gujarat. We combine in-house production scale with strict
               international eco-compliance—giving global importers, retail chains, and hospitality
               brands reliable container turnarounds, custom OEM printing, and consistent batch

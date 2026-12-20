@@ -46,7 +46,7 @@ export function OemAndQuality({ onOpenQuote }) {
             <div className="relative overflow-hidden rounded-[24px] border border-white/15 bg-[#193026]">
               <img
                 src={assetUrl('/images/greener-future.jpg')}
-                alt="Sustainable manufacturing and eco-friendly packaging commitment at WhiteFiber"
+                alt="Sustainable manufacturing and eco-friendly packaging commitment at WhiteFiber Industries"
                 width={612}
                 height={382}
                 className="aspect-[16/10] w-full object-cover opacity-85"
@@ -54,7 +54,7 @@ export function OemAndQuality({ onOpenQuote }) {
               <div className="p-6">
                 <div className="flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-[#84D8AA]">
                   <Shield className="h-4 w-4" />
-                  WhiteFiber Quality Management
+                  WhiteFiber Industries Quality Management
                 </div>
                 <p className="mt-2 text-sm leading-relaxed text-[#DCE5DF]">
                   Dedicated QC checks across GSM weight tolerance, liquid leak-testing, heat

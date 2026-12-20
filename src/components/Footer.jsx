@@ -30,7 +30,7 @@ export function Footer({ onOpenQuote, onOpenCookieSettings }) {
         <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-6 rounded-[24px] border border-white/10 bg-white/[0.04] p-6 mb-12">
           <div>
             <p className="font-mono text-xs font-semibold uppercase tracking-widest text-[#84D8AA]">
-              Partner With WhiteFiber
+              Partner With WhiteFiber Industries
             </p>
             <h2 className="mt-1 font-display text-xl sm:text-2xl font-extrabold text-white">
               Ready to Source Certified Plastic-Free Packaging?
@@ -80,7 +80,7 @@ export function Footer({ onOpenQuote, onOpenCookieSettings }) {
                   </a>
                   <a
                     href={`https://wa.me/${phone.raw}?text=${encodeURIComponent(
-                      'Hello WhiteFiber Headquarters, we would like to inquire about biodegradable export products.'
+                      'Hello WhiteFiber Industries Headquarters, we would like to inquire about biodegradable export products.'
                     )}`}
                     target="_blank"
                     rel="noopener noreferrer"
@@ -122,7 +122,7 @@ export function Footer({ onOpenQuote, onOpenCookieSettings }) {
                   <span>{COMPANY_INFO.plantPhone}</span>
                 </a>
                 <a
-                  href={`https://wa.me/${COMPANY_INFO.plantPhoneRaw}?text=${encodeURIComponent('Hello WhiteFiber Manufacturing Plant, we would like to inquire about biodegradable export products.')}`}
+                  href={`https://wa.me/${COMPANY_INFO.plantPhoneRaw}?text=${encodeURIComponent('Hello WhiteFiber Industries Manufacturing Plant, we would like to inquire about biodegradable export products.')}`}
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label={`WhatsApp ${COMPANY_INFO.plantPhone}`}

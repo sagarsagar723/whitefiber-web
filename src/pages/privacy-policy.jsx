@@ -14,7 +14,7 @@ function PrivacyPolicyPage() {
         <LegalPageLayout
           badge="GDPR & CCPA Compliant"
           title="Privacy Policy"
-          intro="How WhiteFiber collects, uses, and safeguards your B2B inquiry information and cookie preferences when you interact with whitefiber.in."
+          intro="How WhiteFiber Industries collects, uses, and safeguards your B2B inquiry information and cookie preferences when you interact with whitefiber.in."
           sections={PRIVACY_SECTIONS}
           siblingLabel="Terms & Conditions"
           siblingHref={assetUrl('/terms-and-conditions/')}

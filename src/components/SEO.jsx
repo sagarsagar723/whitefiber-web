@@ -55,13 +55,13 @@ export function SEO({
         author: {
           '@type': 'Organization',
           '@id': `${SITE_URL}/#organization`,
-          name: 'WhiteFiber',
+          name: 'WhiteFiber Industries',
           url: `${SITE_URL}/`,
         },
         publisher: {
           '@type': 'Organization',
           '@id': `${SITE_URL}/#organization`,
-          name: 'WhiteFiber',
+          name: 'WhiteFiber Industries',
           url: `${SITE_URL}/`,
           logo: {
             '@type': 'ImageObject',
@@ -112,7 +112,7 @@ export function SEO({
       <meta property="og:description" content={description} />
       <meta property="og:type" content={ogType} />
       <meta property="og:url" content={canonicalUrl} />
-      <meta property="og:site_name" content="WhiteFiber" />
+      <meta property="og:site_name" content="WhiteFiber Industries" />
       <meta property="og:locale" content="en_US" />
       <meta property="og:image" content={ogImage} />
       <meta property="og:image:width" content="1200" />

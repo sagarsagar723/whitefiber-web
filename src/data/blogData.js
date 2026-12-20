@@ -2,7 +2,7 @@ export const BLOG_POSTS = [
   {
     slug: 'sugarcane-bagasse-vs-plastic-foam-clamshells',
     category: 'Bagasse Tableware',
-    seoTitle: 'Bagasse vs. Plastic & Foam Clamshells | WhiteFiber',
+    seoTitle: 'Bagasse vs. Plastic & Foam Clamshells | WhiteFiber Industries',
     title:
       'Sugarcane Bagasse vs. Plastic & Foam Clamshells: A Practical Buyer’s Guide for Restaurants & Cloud Kitchens',
     metaDescription:
@@ -12,7 +12,7 @@ export const BLOG_POSTS = [
     datePublished: '2026-12-01',
     dateModified: '2026-12-04',
     readTime: '7 min read',
-    author: 'WhiteFiber Technical Packaging Desk',
+    author: 'WhiteFiber Industries Technical Packaging Desk',
     image: '/images/blog/bagasse-clamshells-guide.jpg',
     imageWidth: 1200,
     imageHeight: 800,
@@ -70,7 +70,7 @@ export const BLOG_POSTS = [
   {
     slug: 'paper-cups-and-carry-bags-guide-cafes-qsrs',
     category: 'Cups & Carry Bags',
-    seoTitle: 'Paper Cups & Kraft Bags Guide for QSRs | WhiteFiber',
+    seoTitle: 'Paper Cups & Kraft Bags Guide for QSRs | WhiteFiber Industries',
     title: 'How to Choose the Right Paper Cups and Carry Bags for Cafes & QSRs',
     metaDescription:
       'Buyer guide on single-wall vs. double-wall paper cups, aqueous vs. PE/PLA coatings, board GSM weights, and kraft bag handle load capacities for QSRs.',
@@ -79,7 +79,7 @@ export const BLOG_POSTS = [
     datePublished: '2026-12-02',
     dateModified: '2026-12-04',
     readTime: '6 min read',
-    author: 'WhiteFiber Technical Packaging Desk',
+    author: 'WhiteFiber Industries Technical Packaging Desk',
     image: '/images/blog/paper-cups-bags-qsr.jpg',
     imageWidth: 1200,
     imageHeight: 800,
@@ -134,7 +134,7 @@ export const BLOG_POSTS = [
   {
     slug: 'sourcing-bulk-tissues-napkins-kitchen-towels-hospitality',
     category: 'Hospitality Tissues',
-    seoTitle: 'Bulk Tissues, Napkins & Rolls Guide | WhiteFiber',
+    seoTitle: 'Bulk Tissues, Napkins & Rolls Guide | WhiteFiber Industries',
     title: 'Sourcing Bulk Tissues, Napkins, and Kitchen Towel Rolls for Hospitality',
     metaDescription:
       'Procurement guide on tissue ply count, 14–22 GSM weights, virgin ECF vs. recycled pulp softness, wet strength, and hotel dispenser compatibility.',
@@ -143,7 +143,7 @@ export const BLOG_POSTS = [
     datePublished: '2026-12-03',
     dateModified: '2026-12-04',
     readTime: '6 min read',
-    author: 'WhiteFiber Technical Packaging Desk',
+    author: 'WhiteFiber Industries Technical Packaging Desk',
     image: '/images/blog/hospitality-tissues-napkins.jpg',
     imageWidth: 1200,
     imageHeight: 800,
@@ -191,7 +191,7 @@ export const BLOG_POSTS = [
         bullets: [
           'Roll Core Diameters: Standard guest-room toilet rolls typically use 38–45 mm cardboard cores, whereas commercial washroom jumbo rolls and center-pull kitchen dispensers require 60–76 mm cores (or coreless center-pull formats).',
           'Interfold Napkins & Hand Towels: Verify whether dispensers take M-fold, Z-fold, C-fold, or tall-fold sheets, and check folded width within ±2 mm tolerance.',
-          'OEM Retail & Hotel Packaging: WhiteFiber supplies custom-printed facial tissue boxes, kraft-wrapped napkin packs, and poly-wrapped multi-packs under sustainable virgin and recycled fiber sourcing—easily consolidated in 20ft or 40ft HQ containers alongside bagasse tableware and paper cups.',
+          'OEM Retail & Hotel Packaging: WhiteFiber Industries supplies custom-printed facial tissue boxes, kraft-wrapped napkin packs, and poly-wrapped multi-packs under sustainable virgin and recycled fiber sourcing—easily consolidated in 20ft or 40ft HQ containers alongside bagasse tableware and paper cups.',
         ],
       },
     ],
@@ -199,7 +199,7 @@ export const BLOG_POSTS = [
   {
     slug: 'importing-eco-friendly-disposables-from-india-moqs-containers',
     category: 'OEM & Export',
-    seoTitle: 'Importing Eco Disposables from India | WhiteFiber',
+    seoTitle: 'Importing Eco Disposables from India | WhiteFiber Industries',
     title:
       'Importing Eco-Friendly Disposables from India: What Global Distributors Should Know About Quality, MOQs, and Container Loading',
     metaDescription:
@@ -209,7 +209,7 @@ export const BLOG_POSTS = [
     datePublished: '2026-12-04',
     dateModified: '2026-12-05',
     readTime: '7 min read',
-    author: 'WhiteFiber Export & Logistics Desk',
+    author: 'WhiteFiber Industries Export & Logistics Desk',
     image: '/images/blog/india-export-container-loading.jpg',
     imageWidth: 1200,
     imageHeight: 800,
@@ -252,7 +252,7 @@ export const BLOG_POSTS = [
   {
     slug: 'custom-branding-private-label-oem-compostable-printing',
     category: 'OEM & Export',
-    seoTitle: 'Custom OEM Branding on Compostable Packaging | WhiteFiber',
+    seoTitle: 'Custom OEM Branding on Compostable Packaging | WhiteFiber Industries',
     title:
       'Custom Branding & Private Label Packaging: How OEMs Print Logos on Bagasse, Paper Cups, and Kraft Bags Without Compromising Compostability',
     metaDescription:
@@ -262,7 +262,7 @@ export const BLOG_POSTS = [
     datePublished: '2026-12-04',
     dateModified: '2026-12-05',
     readTime: '6 min read',
-    author: 'WhiteFiber OEM Production Desk',
+    author: 'WhiteFiber Industries OEM Production Desk',
     image: '/images/blog/custom-oem-printing-packaging.jpg',
     imageWidth: 1200,
     imageHeight: 800,
@@ -280,7 +280,7 @@ export const BLOG_POSTS = [
         heading: 'Why Standard Solvent Inks Disqualify Compostable Claims',
         paragraphs: [
           'Many hospitality brands assume any logo print can go onto a compostable cup or kraft bag. In reality, conventional solvent-based or metallic foil inks can introduce heavy metals and non-biodegradable binders that fail EN 13432 or BPI disintegration and ecotoxicity testing.',
-          'To keep finished private-label packaging compliant, WhiteFiber uses food-safe water-based flexographic and soy-based pigment inks on paper cups (up to 6-color registration), kraft carry bags (Pantone and flexo print), and retail tissue boxes—eliminating volatile organic solvents and keeping ink coverage well within certification limits.',
+          'To keep finished private-label packaging compliant, WhiteFiber Industries uses food-safe water-based flexographic and soy-based pigment inks on paper cups (up to 6-color registration), kraft carry bags (Pantone and flexo print), and retail tissue boxes—eliminating volatile organic solvents and keeping ink coverage well within certification limits.',
         ],
       },
       {
@@ -305,7 +305,7 @@ export const BLOG_POSTS = [
   {
     slug: 'gujarat-quality-control-batch-testing-packaging-exports',
     category: 'OEM & Export',
-    seoTitle: 'Quality Control & Batch Testing in Exports | WhiteFiber',
+    seoTitle: 'Quality Control & Batch Testing in Exports | WhiteFiber Industries',
     title:
       'From Gujarat to Global Markets: How Quality Control & Batch Testing Work in Disposable Packaging Exports',
     metaDescription:
@@ -315,7 +315,7 @@ export const BLOG_POSTS = [
     datePublished: '2026-12-04',
     dateModified: '2026-12-05',
     readTime: '6 min read',
-    author: 'WhiteFiber Quality Assurance Team',
+    author: 'WhiteFiber Industries Quality Assurance Team',
     image: '/images/blog/qc-batch-testing-exports.jpg',
     imageWidth: 1200,
     imageHeight: 800,
@@ -358,7 +358,7 @@ export const BLOG_POSTS = [
   {
     slug: 'decoding-compostable-certifications-bpi-en13432-fsc',
     category: 'Compliance & Safety',
-    seoTitle: 'BPI, EN 13432 & FSC Certifications Explained | WhiteFiber',
+    seoTitle: 'BPI, EN 13432 & FSC Certifications Explained | WhiteFiber Industries',
     title:
       'Decoding Compostable Packaging Certifications: BPI, EN 13432, and FSC Explained for Importers',
     metaDescription:
@@ -368,7 +368,7 @@ export const BLOG_POSTS = [
     datePublished: '2026-12-04',
     dateModified: '2026-12-05',
     readTime: '7 min read',
-    author: 'WhiteFiber Compliance & Quality Desk',
+    author: 'WhiteFiber Industries Compliance & Quality Desk',
     image: '/images/blog/compostable-certifications-bpi-en13432-fsc.jpg',
     imageWidth: 1200,
     imageHeight: 800,
@@ -410,7 +410,7 @@ export const BLOG_POSTS = [
   {
     slug: 'pfas-free-food-packaging-chemical-free-grease-resistance',
     category: 'Compliance & Safety',
-    seoTitle: 'PFAS-Free Food Packaging & Grease Resistance | WhiteFiber',
+    seoTitle: 'PFAS-Free Food Packaging & Grease Resistance | WhiteFiber Industries',
     title:
       'PFAS-Free Food Packaging: Why Chemical-Free Grease Resistance Matters for Restaurants and Retail',
     metaDescription:
@@ -420,7 +420,7 @@ export const BLOG_POSTS = [
     datePublished: '2026-12-04',
     dateModified: '2026-12-05',
     readTime: '6 min read',
-    author: 'WhiteFiber Compliance & Quality Desk',
+    author: 'WhiteFiber Industries Compliance & Quality Desk',
     image: '/images/blog/pfas-free-grease-resistance.jpg',
     imageWidth: 1200,
     imageHeight: 800,
@@ -462,7 +462,7 @@ export const BLOG_POSTS = [
   {
     slug: 'bleached-vs-unbleached-bagasse-and-tissue-ecf-food-safety',
     category: 'Compliance & Safety',
-    seoTitle: 'Bleached ECF vs. Unbleached Bagasse & Tissue | WhiteFiber',
+    seoTitle: 'Bleached ECF vs. Unbleached Bagasse & Tissue | WhiteFiber Industries',
     title:
       'Bleached vs. Unbleached Bagasse and Tissue Paper: Understanding Chlorine-Free Processing and Food Safety',
     metaDescription:
@@ -472,7 +472,7 @@ export const BLOG_POSTS = [
     datePublished: '2026-12-04',
     dateModified: '2026-12-05',
     readTime: '6 min read',
-    author: 'WhiteFiber Technical Packaging Desk',
+    author: 'WhiteFiber Industries Technical Packaging Desk',
     image: '/images/blog/bleached-vs-unbleached-fiber.jpg',
     imageWidth: 1200,
     imageHeight: 800,
@@ -513,7 +513,7 @@ export const BLOG_POSTS = [
   {
     slug: 'compartment-meal-trays-vs-round-bowls-indian-asian-cuisine',
     category: 'Technical Guides',
-    seoTitle: 'Compartment Trays vs. Round Bowls Guide | WhiteFiber',
+    seoTitle: 'Compartment Trays vs. Round Bowls Guide | WhiteFiber Industries',
     title:
       'Compartment Meal Trays vs. Round Bowls: Designing Spill-Proof Takeaway Packaging for Indian and Asian Cuisines',
     metaDescription:
@@ -523,7 +523,7 @@ export const BLOG_POSTS = [
     datePublished: '2026-12-05',
     dateModified: '2026-12-05',
     readTime: '6 min read',
-    author: 'WhiteFiber Technical Packaging Desk',
+    author: 'WhiteFiber Industries Technical Packaging Desk',
     image: '/images/blog/compartment-trays-vs-bowls-curry.jpg',
     imageWidth: 1200,
     imageHeight: 800,
@@ -564,7 +564,7 @@ export const BLOG_POSTS = [
   {
     slug: 'pe-coated-vs-aqueous-coated-paper-cups-recycling-rules',
     category: 'Technical Guides',
-    seoTitle: 'PE vs. Aqueous Coated Paper Cups Guide | WhiteFiber',
+    seoTitle: 'PE vs. Aqueous Coated Paper Cups Guide | WhiteFiber Industries',
     title:
       'PE-Coated vs. Aqueous (Water-Based) Coated Paper Cups: Which Lining Fits Your Market’s Recycling Rules?',
     metaDescription:
@@ -574,7 +574,7 @@ export const BLOG_POSTS = [
     datePublished: '2026-12-05',
     dateModified: '2026-12-05',
     readTime: '6 min read',
-    author: 'WhiteFiber Technical Packaging Desk',
+    author: 'WhiteFiber Industries Technical Packaging Desk',
     image: '/images/blog/pe-vs-aqueous-coated-cups.jpg',
     imageWidth: 1200,
     imageHeight: 800,
@@ -616,7 +616,7 @@ export const BLOG_POSTS = [
   {
     slug: 'virgin-pulp-vs-recycled-fiber-tissue-hotels-offices',
     category: 'Technical Guides',
-    seoTitle: 'Virgin vs. Recycled Tissue for Hotels | WhiteFiber',
+    seoTitle: 'Virgin vs. Recycled Tissue for Hotels | WhiteFiber Industries',
     title:
       'Virgin Pulp vs. Recycled Fiber in Tissue Products: Balancing Softness, Strength, and Sustainability for Hotels & Offices',
     metaDescription:
@@ -626,7 +626,7 @@ export const BLOG_POSTS = [
     datePublished: '2026-12-05',
     dateModified: '2026-12-05',
     readTime: '6 min read',
-    author: 'WhiteFiber Hospitality Supply Desk',
+    author: 'WhiteFiber Industries Hospitality Supply Desk',
     image: '/images/blog/virgin-vs-recycled-tissue-hotels.jpg',
     imageWidth: 1200,
     imageHeight: 800,
@@ -661,7 +661,7 @@ export const BLOG_POSTS = [
       {
         heading: 'Private-Label Packaging & Container Consolidation',
         paragraphs: [
-          'WhiteFiber packages custom-printed facial tissue cubes, flat boxes, poly-wrapped multi-rolls, and kraft-bundled napkins for hotel groups and FM distributors—loading cleanly in 20ft or 40ft HQ containers from Morbi.',
+          'WhiteFiber Industries packages custom-printed facial tissue cubes, flat boxes, poly-wrapped multi-rolls, and kraft-bundled napkins for hotel groups and FM distributors—loading cleanly in 20ft or 40ft HQ containers from Morbi.',
         ],
       },
     ],
@@ -669,7 +669,7 @@ export const BLOG_POSTS = [
   {
     slug: 'bagasse-cold-chain-freezer-and-microwave-performance',
     category: 'Technical Guides',
-    seoTitle: 'Bagasse Freezer & Microwave Performance | WhiteFiber',
+    seoTitle: 'Bagasse Freezer & Microwave Performance | WhiteFiber Industries',
     title:
       'Cold Chain & Freezer Performance: Can Sugarcane Bagasse Containers Handle Refrigeration and Microwave Reheating?',
     metaDescription:
@@ -679,7 +679,7 @@ export const BLOG_POSTS = [
     datePublished: '2026-12-05',
     dateModified: '2026-12-05',
     readTime: '6 min read',
-    author: 'WhiteFiber Technical Packaging Desk',
+    author: 'WhiteFiber Industries Technical Packaging Desk',
     image: '/images/blog/bagasse-cold-chain-freezer-microwave.jpg',
     imageWidth: 1200,
     imageHeight: 800,

@@ -79,7 +79,7 @@ export function Hero({ onOpenQuote, onOpenCatalog }) {
             <div className="relative overflow-hidden rounded-[24px] border border-[#E5E2DA] bg-[#EAE6DC] shadow-xl">
               <img
                 src={assetUrl('/images/hero-packaging.jpg')}
-                alt="WhiteFiber eco-friendly packaging collection including virgin kraft bags, sugarcane bagasse clamshells, ripple paper cups, and facial tissues"
+                alt="WhiteFiber Industries eco-friendly packaging collection including virgin kraft bags, sugarcane bagasse clamshells, ripple paper cups, and facial tissues"
                 width={1376}
                 height={768}
                 className="aspect-[16/11] w-full object-cover"

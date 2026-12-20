@@ -21,7 +21,7 @@ export function LegalPageLayout({
           className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#1B6B44] hover:underline"
         >
           <ArrowLeft className="h-3.5 w-3.5" />
-          Back to WhiteFiber Home
+          Back to WhiteFiber Industries Home
         </a>
 
         <div className="mt-5">

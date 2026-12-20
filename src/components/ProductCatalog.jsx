@@ -193,7 +193,7 @@ export function ProductCatalog({ sampleSelection, onToggleSample, onQuoteProduct
         {/* Responsive Category Selector Grid (zero mobile overflow) */}
         <div
           role="tablist"
-          aria-label="WhiteFiber product categories"
+          aria-label="WhiteFiber Industries product categories"
           className="mt-8 grid grid-cols-2 gap-2.5 lg:grid-cols-4"
         >
           {PRODUCT_CATEGORIES.map((category) => {

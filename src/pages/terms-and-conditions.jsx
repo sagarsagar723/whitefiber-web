@@ -14,7 +14,7 @@ function TermsPage() {
         <LegalPageLayout
           badge="B2B Trade & Website Terms"
           title="Terms & Conditions"
-          intro="Commercial and website usage terms governing RFQ inquiries, OEM private-label manufacturing requests, and international supply quotations from WhiteFiber."
+          intro="Commercial and website usage terms governing RFQ inquiries, OEM private-label manufacturing requests, and international supply quotations from WhiteFiber Industries."
           sections={TERMS_SECTIONS}
           siblingLabel="Privacy Policy"
           siblingHref={assetUrl('/privacy-policy/')}

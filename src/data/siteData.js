@@ -1,7 +1,7 @@
 import { WORLD_COUNTRIES } from './countries';
 
 export const COMPANY_INFO = {
-  brandName: 'WhiteFiber',
+  brandName: 'WhiteFiber Industries',
   tagline: 'SUSTAINABLE LIVING',
   email: 'export@whitefiber.in',
   plantEmail: 'sales@whitefiber.in',
@@ -55,7 +55,7 @@ export const PRODUCT_CATEGORIES = [
     imageWidth: 1600,
     imageHeight: 1200,
     imageAlt:
-      'Sugarcane bagasse biodegradable plates, meal trays, bowls, and hinged clamshell containers by WhiteFiber',
+      'Sugarcane bagasse biodegradable plates, meal trays, bowls, and hinged clamshell containers by WhiteFiber Industries',
     images: [
       {
         src: '/images/bagasse/bagasse-assortment.jpg',
@@ -175,14 +175,14 @@ export const PRODUCT_CATEGORIES = [
     imageWidth: 1024,
     imageHeight: 1024,
     imageAlt:
-      'Plastic-free aqueous-coated single wall, double wall, and ripple paper cups with fiber lids by WhiteFiber',
+      'Plastic-free aqueous-coated single wall, double wall, and ripple paper cups with fiber lids by WhiteFiber Industries',
     images: [
       {
         src: '/images/product-cups.jpg',
         width: 1024,
         height: 1024,
         label: 'Aqueous-Coated Cup Lineup',
-        alt: 'Plastic-free aqueous-coated single wall, double wall, and ripple paper cups with fiber lids by WhiteFiber',
+        alt: 'Plastic-free aqueous-coated single wall, double wall, and ripple paper cups with fiber lids by WhiteFiber Industries',
       },
       {
         src: '/images/cups/cups-printed-lineup.jpg',
@@ -429,7 +429,7 @@ export const PRODUCT_CATEGORIES = [
         width: 1600,
         height: 1200,
         label: 'High-Yield Multi-Roll Packs',
-        alt: 'Unrolled crisp white multi-ply tissue strip framed by bathroom rolls on a WhiteFiber forest-green surface',
+        alt: 'Unrolled crisp white multi-ply tissue strip framed by bathroom rolls on a WhiteFiber Industries forest-green surface',
       },
       {
         src: '/images/tissues/tissue-soft-hand.jpg',

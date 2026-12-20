@@ -89,7 +89,7 @@ export function BlogSection({ onOpenQuote, onOpenCatalog }) {
           description={activePost.metaDescription}
           path={`/?article=${activePost.slug}`}
           ogType="article"
-          ogImageAlt={`${activePost.title} — WhiteFiber`}
+          ogImageAlt={`${activePost.title} — WhiteFiber Industries`}
           article={{
             headline: activePost.title,
             image: activePost.image,
@@ -328,7 +328,7 @@ export function BlogSection({ onOpenQuote, onOpenCatalog }) {
               {/* Internal Links & Conversion Actions */}
               <div className="mt-8 rounded-[18px] border border-[#1B6B44]/20 bg-[#EFF4EF] p-6">
                 <h3 className="font-display text-lg font-bold text-[#141B17]">
-                  Source {activePost.relatedProductLine} Direct from WhiteFiber
+                  Source {activePost.relatedProductLine} Direct from WhiteFiber Industries
                 </h3>
                 <p className="mt-1.5 text-sm text-[#4D5952]">
                   Review full GSM specs in our{' '}
